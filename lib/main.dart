@@ -75,7 +75,17 @@ class MyApp extends StatelessWidget {
                   child: ListTile(
                     leading: Icon(Icons.location_on, color: Colors.brown),
                     title: Text(
-                      "Adres: İstanbul, Türkiye",
+                      "Adres: Erzurum, Türkiye",
+                      style: TextStyle(fontSize: 18, color: Colors.brown),
+                    ),
+                  ),
+                ),
+                Card(
+                  margin: EdgeInsets.symmetric(horizontal: 45, vertical: 10),
+                  child: ListTile(
+                    leading: Icon(Icons.access_time, color: Colors.brown),
+                    title: Text(
+                      "Çalışma Saatleri: 9:00 - 22:00",
                       style: TextStyle(fontSize: 18, color: Colors.brown),
                     ),
                   ),
